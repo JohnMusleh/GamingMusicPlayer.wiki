@@ -5,3 +5,4 @@ This is the project diary, all important updates, meetings and progress will be 
 | 14/9/2018 | Finished writing the core of the music player |
 | 19/9/2018 | Met with mentor dan, talked about capturing mouse and keyboard input and how to turn it into a signal |
 | 21/9/2018 | Initialized github repository |
+| 20/10/2018 | Fixed the remove track button bug |
