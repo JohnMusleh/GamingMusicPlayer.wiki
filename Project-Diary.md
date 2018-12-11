@@ -10,3 +10,4 @@ This is the project diary, all important updates, meetings and progress will be 
 | 20/10/2018 | Fixed the remove track button bug |
 | 29/10/2018 | Finished required project documentation in hebrew |
 | 4/11/2018 | Finished capturing mouse and keyboard data globally|
+| 1/12/2018 | Finished required documentation for project proposal|
