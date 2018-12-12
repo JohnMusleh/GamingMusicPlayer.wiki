@@ -11,3 +11,4 @@ This is the project diary, all important updates, meetings and progress will be 
 | 29/10/2018 | Finished required project documentation in hebrew |
 | 4/11/2018 | Finished capturing mouse and keyboard data globally|
 | 1/12/2018 | Finished required documentation for project proposal|
+| 12/12/2018 | Finished converting keyboard input data to signal data|
