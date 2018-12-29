@@ -13,3 +13,4 @@ This is the project diary, all important updates, meetings and progress will be 
 | 1/12/2018 | Finished required documentation for project proposal|
 | 12/12/2018 | Finished converting keyboard input data to signal data|
 | 19/12/2018 | Finished converting mouse input data to signal data|
+| 26/12/2018 | Finished implementing beat detection algorithm|
