@@ -15,3 +15,4 @@ This is the project diary, all important updates, meetings and progress will be 
 | 19/12/2018 | Finished converting mouse input data to signal data|
 | 26/12/2018 | Finished implementing beat detection algorithm|
 | 5/1/2018 | Fixed few errors and bugs with mouse signal data to make it work with the BPM algorithm|
+| 15/1/2018 | Meeting with mentor Dan about project progress and alpha release with demo|
