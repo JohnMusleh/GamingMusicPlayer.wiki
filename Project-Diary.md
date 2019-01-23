@@ -2,18 +2,18 @@ This is the project diary, all important updates, meetings and progress will be 
 
 | Date | Notes| Links |
 | ------------ |:-------------:|:-------------:|
-| 14/9/2018 | Finished writing the core of the music player | [commit](https://github.com/alkerr/GamingMusicPlayer/commit/edf2e69928b4eac3ae84a905ec7c514db9e0d5f6)|
+| 14/9/2018 | Finished writing the core of the music player |
 | 19/9/2018 | Met with mentor Dan, talked about capturing mouse and keyboard input and how to turn it into a signal |
-| 21/9/2018 | Initialized github repository with project diary, project board and more|
+| 21/9/2018 | Initialized github repository with project diary, project board and more| [commit](https://github.com/alkerr/GamingMusicPlayer/commit/edf2e69928b4eac3ae84a905ec7c514db9e0d5f6)|
 | 28/9/2018 | Finished the market research document|
 | 5/10/2018 | Finished writing the requirements table|
-| 20/10/2018 | Fixed the remove track button bug |
+| 20/10/2018 | Fixed the remove track button bug | [commit](https://github.com/alkerr/GamingMusicPlayer/commit/c136287f783cbda8a0aa86eb97961e522cf63c2b)|
 | 29/10/2018 | Finished required project documentation in hebrew |
-| 4/11/2018 | Finished capturing mouse and keyboard data globally|
+| 4/11/2018 | Finished capturing mouse and keyboard data globally| [commit](https://github.com/alkerr/GamingMusicPlayer/commit/20772b02a3719876411ff97754672147bf941747) |
 | 1/12/2018 | Finished required documentation for project proposal|
-| 12/12/2018 | Finished converting keyboard input data to signal data|
-| 19/12/2018 | Finished converting mouse input data to signal data|
-| 26/12/2018 | Finished implementing beat detection algorithm|
-| 5/1/2018 | Fixed few errors and bugs with mouse signal data to make it work with the BPM algorithm|
+| 12/12/2018 | Finished converting keyboard input data to signal data|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/b01d5153ddf3d543e46fea83ff8d4b09a5756080) |
+| 19/12/2018 | Finished converting mouse input data to signal data|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/901113760a80b7334d37b99599d0650fdbfe0fc1) |
+| 26/12/2018 | Finished implementing beat detection algorithm| [commit](https://github.com/alkerr/GamingMusicPlayer/commit/1f9f67250b8c0ce0608618a5bfc047e108e0743d)
+| 5/1/2018 | Fixed few errors and bugs with mouse signal data to make it work with the BPM algorithm|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/bf9496d205c78e3d112efb452260f2ffa276d0c8) |
 | 15/1/2018 | Meeting with mentor Dan about project progress and alpha release with demo|
 | 23/1/2018 | Finished implementing a song matching feature for alpha demo|
