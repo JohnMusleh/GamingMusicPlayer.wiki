@@ -2,7 +2,7 @@ This is the project diary, all important updates, meetings and progress will be 
 
 | Date | Notes| Links |
 | ------------ |:-------------:|:-------------:|
-| 14/9/2018 | Finished writing the core of the music player | link |
+| 14/9/2018 | Finished writing the core of the music player | [commit](https://github.com/alkerr/GamingMusicPlayer/commit/edf2e69928b4eac3ae84a905ec7c514db9e0d5f6)|
 | 19/9/2018 | Met with mentor Dan, talked about capturing mouse and keyboard input and how to turn it into a signal |
 | 21/9/2018 | Initialized github repository with project diary, project board and more|
 | 28/9/2018 | Finished the market research document|
