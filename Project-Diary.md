@@ -14,7 +14,7 @@ This is the project diary, all important updates, meetings and progress will be 
 | 12/12/2018 | Finished converting keyboard input data to signal data|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/b01d5153ddf3d543e46fea83ff8d4b09a5756080) |
 | 19/12/2018 | Finished converting mouse input data to signal data|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/901113760a80b7334d37b99599d0650fdbfe0fc1) |
 | 26/12/2018 | Finished implementing beat detection algorithm| [commit](https://github.com/alkerr/GamingMusicPlayer/commit/1f9f67250b8c0ce0608618a5bfc047e108e0743d)
-| 5/1/2018 | Fixed few errors and bugs with mouse signal data to make it work with the BPM algorithm|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/bf9496d205c78e3d112efb452260f2ffa276d0c8) |
-| 15/1/2018 | Meeting with mentor Dan about project progress and alpha release with demo|
-| 23/1/2018 | Finished implementing a song matching feature for alpha demo|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/89fa34375220cf70ef720664d2320e9a5883fced) |
-| 30/1/2018 | Finished implementing TS3 voice prioritization feature for alpha demo|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/d6cdab50c3869d3a0b59f8e356f431e39a1ad102) |
+| 5/1/2019 | Fixed few errors and bugs with mouse signal data to make it work with the BPM algorithm|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/bf9496d205c78e3d112efb452260f2ffa276d0c8) |
+| 15/1/2019  | Meeting with mentor Dan about project progress and alpha release with demo|
+| 23/1/2019 | Finished implementing a song matching feature for alpha demo|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/89fa34375220cf70ef720664d2320e9a5883fced) |
+| 30/1/2019 | Finished implementing TS3 voice prioritization feature for alpha demo|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/d6cdab50c3869d3a0b59f8e356f431e39a1ad102) |
