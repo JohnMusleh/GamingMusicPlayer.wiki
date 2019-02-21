@@ -20,3 +20,4 @@ This is the project diary, all important updates, meetings and progress will be 
 | 30/1/2019 | Finished implementing TS3 voice prioritization feature for alpha demo|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/d6cdab50c3869d3a0b59f8e356f431e39a1ad102) |
 | 6/2/2019 | Met with mentor Dan, talked about alpha demo and documentation| |
 | 15/2/2019 | Finished alpha documentation with demo video| |
+| 19/2/2019 | Met with mentor Dan, reviewed my alpha documentation| |
