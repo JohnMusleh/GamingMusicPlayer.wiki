@@ -17,7 +17,7 @@ This is the project diary, all important updates, meetings and progress will be 
 | 5/1/2019 | Fixed few errors and bugs with mouse signal data to make it work with the BPM algorithm|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/bf9496d205c78e3d112efb452260f2ffa276d0c8) |
 | 15/1/2019  | Meeting with mentor Dan about project progress and alpha release with demo|
 | 23/1/2019 | Finished implementing a song matching feature for alpha demo|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/89fa34375220cf70ef720664d2320e9a5883fced) |
-| 30/1/2019 | Finished implementing TS3 voice prioritization feature for alpha demo|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/d6cdab50c3869d3a0b59f8e356f431e39a1ad102) |
+| 30/1/2019 | Finished implementing voice prioritization feature for alpha demo|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/d6cdab50c3869d3a0b59f8e356f431e39a1ad102) |
 | 6/2/2019 | Met with mentor Dan, talked about alpha demo and documentation| |
 | 15/2/2019 | Finished alpha documentation with demo video|[video](https://drive.google.com/file/d/1iWoMufAAyp9k6E6x2sDIcs4CjEDHueP9/view)|
 | 19/2/2019 | Met with mentor Dan, reviewed my alpha documentation and future plans| |
