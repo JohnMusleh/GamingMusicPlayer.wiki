@@ -25,3 +25,4 @@ This is the project diary, all important updates, meetings and progress will be 
 | 8/3/2019 |began implementing timbre values algorithm|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/a639e8a2069152b9bc2ef454cb5589329283e70f) |
 | 15/3/2019 |implemented database to hold the values computed|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/a639e8a2069152b9bc2ef454cb5589329283e70f) |
 | 17/3/2019 | met with mentor Dan, reviewed database and timbre values, talked about fixing and future work to improve song matching| |
+| 2/4/2019 | Added timbre values into song matcher| |
