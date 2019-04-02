@@ -22,7 +22,8 @@ This is the project diary, all important updates, meetings and progress will be 
 | 15/2/2019 | Finished alpha documentation with demo video|[video](https://drive.google.com/file/d/1iWoMufAAyp9k6E6x2sDIcs4CjEDHueP9/view)|
 | 19/2/2019 | Met with mentor Dan, reviewed my alpha documentation and future plans| |
 | 22/2/2019 | Fixed alpha documentation according to plan| |
-| 8/3/2019 |began implementing timbre values algorithm|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/a639e8a2069152b9bc2ef454cb5589329283e70f) |
-| 15/3/2019 |implemented database to hold the values computed|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/a639e8a2069152b9bc2ef454cb5589329283e70f) |
-| 17/3/2019 | met with mentor Dan, reviewed database and timbre values, talked about fixing and future work to improve song matching| |
-| 2/4/2019 | Added timbre values into song matcher| |
+| 8/3/2019 | Began implementing timbre values algorithm|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/a639e8a2069152b9bc2ef454cb5589329283e70f) |
+| 15/3/2019 | Implemented database to hold the values computed|[commit](https://github.com/alkerr/GamingMusicPlayer/commit/a639e8a2069152b9bc2ef454cb5589329283e70f) |
+| 17/3/2019 | Met with mentor Dan, reviewed database and timbre values, talked about fixing and future work to improve song matching| |
+| 20/3/2019 | Fixed mouse+keyboard processors| [commit](https://github.com/alkerr/GamingMusicPlayer/commit/bfdc05ce51ef5da1b6ef880871d51e34f4c1ee6f)|
+| 2/4/2019 | Added timbre values into song matcher| [commit](https://github.com/alkerr/GamingMusicPlayer/commit/ecb8ced162b59c650a9ecbc255df11e4fe6e20e4#diff-428b3416af74e29fb23d6f274be1743d)|
