@@ -29,3 +29,4 @@ This is the project diary, all important updates, meetings and progress will be 
 | 2/4/2019 | Added timbre values into song matcher| [commit](https://github.com/alkerr/GamingMusicPlayer/commit/ecb8ced162b59c650a9ecbc255df11e4fe6e20e4#diff-428b3416af74e29fb23d6f274be1743d)|
 | 8/4/2019 | Met with mentor Dan, talked about improving song matching and GUI updates| |
 | 19/4/2019 | Implemented History queue in song matching feature| |
+| 26/4/2019 | Implemented overlay and saving settings| [commit](https://github.com/alkerr/GamingMusicPlayer/commit/7c0d8fedc58ebc94f0137de8fcbe1c67765ef87e) |
