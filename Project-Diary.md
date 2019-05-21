@@ -31,3 +31,5 @@ This is the project diary, all important updates, meetings and progress will be 
 | 19/4/2019 | Implemented History queue in song matching feature| |
 | 26/4/2019 | Implemented overlay and saving settings| [commit](https://github.com/alkerr/GamingMusicPlayer/commit/7c0d8fedc58ebc94f0137de8fcbe1c67765ef87e) |
 | 30/4/2019 | Met with mentor Dan, talked about testing song matching and keyboard/mouse analysis| |
+| 14/5/2019 | Met with mentor Dan, talked about results of song matching tests and possible new approach| |
+| 17/5/2019 | Finished testing new approach and decided to add a machine learning model | |
