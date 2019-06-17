@@ -33,6 +33,8 @@ This is the project diary, all important updates, meetings and progress will be 
 | 30/4/2019 | Met with mentor Dan, talked about testing song matching and keyboard/mouse analysis| |
 | 14/5/2019 | Met with mentor Dan, talked about results of song matching tests and possible new approach| |
 | 17/5/2019 | Finished testing new approach and decided to add a machine learning model | |
-| 20/5/2019 | Implemented model on python and began testing model | |
+| 20/5/2019 | Implemented learning model on python and began testing model | |
 | 22/5/2019 | Finished beta report and sent to Dan to sign | |
-| 31/5/2019 | Implemented the same model on the application using ML.NET | |
+| 5/6/2019 | Implemented search mechanism for database view, search results grouped by album metadata| |
+| 10/6/2019 | GUI updates and improvements- added graphical settings button, added graphical feature toggle buttons | |
+| 17/6/2019 | Hooked python learning module to C# application | |
