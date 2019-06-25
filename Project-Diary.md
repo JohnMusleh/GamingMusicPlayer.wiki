@@ -38,3 +38,5 @@ This is the project diary, all important updates, meetings and progress will be 
 | 5/6/2019 | Implemented search mechanism for database view, search results grouped by album metadata| |
 | 10/6/2019 | GUI updates and improvements- added graphical settings button, added graphical feature toggle buttons | |
 | 17/6/2019 | Hooked python learning module to C# application | |
+| 18/6/2019 | Met with Mentor Dan, reviewed the final project report | |
+| 25/6/2019 | Finished fixing final project report and the video | |
