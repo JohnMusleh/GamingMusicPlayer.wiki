@@ -36,7 +36,7 @@ This is the project diary, all important updates, meetings and progress will be 
 | 20/5/2019 | Implemented learning model on python and began testing model | |
 | 22/5/2019 | Finished beta report and sent to Dan to sign | |
 | 5/6/2019 | Implemented search mechanism for database view, search results grouped by album metadata| |
-| 10/6/2019 | GUI updates and improvements- added graphical settings button, added graphical feature toggle buttons | |
+| 10/6/2019 | GUI updates and improvements- added graphical settings button, added graphical feature toggle buttons |[commit](https://github.com/alkerr/GamingMusicPlayer/commit/ff4cf5d6bca0debe7f43fdd4717cc42261c74d30) |
 | 17/6/2019 | Hooked python learning module to C# application | |
 | 18/6/2019 | Met with Mentor Dan, reviewed the final project report | |
 | 25/6/2019 | Finished fixing final project report and the video | |
