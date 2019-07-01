@@ -40,3 +40,4 @@ This is the project diary, all important updates, meetings and progress will be 
 | 17/6/2019 | Hooked python learning module to C# application | |
 | 18/6/2019 | Met with Mentor Dan, reviewed the final project report | |
 | 25/6/2019 | Finished fixing final project report and the video | |
+| 30/6/2019 | Few fixes on report and video and submission | |
