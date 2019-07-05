@@ -41,3 +41,5 @@ This is the project diary, all important updates, meetings and progress will be 
 | 18/6/2019 | Met with Mentor Dan, reviewed the final project report | |
 | 25/6/2019 | Finished fixing final project report and the video | |
 | 30/6/2019 | Few fixes on report and video and submission | |
+| 4/7/2019 | Finished preparing the presentation and sent to mentor Dan| |
+| 5/7/2019 | Few version control fixes and released the application| [commit](https://github.com/alkerr/GamingMusicPlayer/commit/2289ea3eecc76e0a3ed3c7a21195045a1820c82b) |
